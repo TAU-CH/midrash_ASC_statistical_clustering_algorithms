@@ -1,0 +1,4 @@
+algorithm,n_groups,accuracy_global_manuscript
+Agglomerative,19,0.631578947368421
+GMM,19,0.631578947368421
+KMeans,19,0.631578947368421

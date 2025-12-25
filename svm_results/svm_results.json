@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "description": "SVM script mode classification (French vs German)",
+    "random_state": 42,
+    "test_size": 0.2
+  },
+  "dataset": {
+    "features_csv": "svm_results/svm_features.csv",
+    "n_samples": 37,
+    "n_features": 44,
+    "feature_columns": [
+      "Aleph_hist_bin_0",
+      "Aleph_hist_bin_1",
+      "Aleph_hist_bin_2",
+      "Aleph_hist_bin_3",
+      "Aleph_hist_bin_4",
+      "Aleph_mean",
+      "Aleph_median",
+      "Aleph_std",
+      "Aleph_var",
+      "Aleph_skew",
+      "Aleph_kurt",
+      "Mem_hist_bin_0",
+      "Mem_hist_bin_1",
+      "Mem_hist_bin_2",
+      "Mem_hist_bin_3",
+      "Mem_hist_bin_4",
+      "Mem_mean",
+      "Mem_median",
+      "Mem_std",
+      "Mem_var",
+      "Mem_skew",
+      "Mem_kurt",
+      "Shin_hist_bin_0",
+      "Shin_hist_bin_1",
+      "Shin_hist_bin_2",
+      "Shin_hist_bin_3",
+      "Shin_hist_bin_4",
+      "Shin_mean",
+      "Shin_median",
+      "Shin_std",
+      "Shin_var",
+      "Shin_skew",
+      "Shin_kurt",
+      "Tav_hist_bin_0",
+      "Tav_hist_bin_1",
+      "Tav_hist_bin_2",
+      "Tav_hist_bin_3",
+      "Tav_hist_bin_4",
+      "Tav_mean",
+      "Tav_median",
+      "Tav_std",
+      "Tav_var",
+      "Tav_skew",
+      "Tav_kurt"
+    ],
+    "label_map": {
+      "French": 0,
+      "German": 1
+    },
+    "class_names": [
+      "French",
+      "German"
+    ],
+    "train_size": 29,
+    "test_size": 8
+  },
+  "cv_results": {
+    "cv_strategy": "StratifiedKFold(n_splits=5, shuffle=True)",
+    "linear_svm_cv_scores": [
+      0.5,
+      0.5,
+      0.5,
+      0.6666666666666666,
+      0.4
+    ],
+    "linear_svm_cv_mean": 0.5133333333333333,
+    "linear_svm_cv_std": 0.08589399151150082,
+    "grid_best_params": {
+      "svm__C": 1.0,
+      "svm__degree": 2,
+      "svm__gamma": "scale",
+      "svm__kernel": "poly"
+    },
+    "grid_best_score": 0.7933333333333333
+  },
+  "test_results": {
+    "test_accuracy": 0.75,
+    "confusion_matrix": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "1": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1-score": 0.8571428571428571,
+        "support": 6.0
+      },
+      "accuracy": 0.75,
+      "macro avg": {
+        "precision": 0.375,
+        "recall": 0.5,
+        "f1-score": 0.42857142857142855,
+        "support": 8.0
+      },
+      "weighted avg": {
+        "precision": 0.5625,
+        "recall": 0.75,
+        "f1-score": 0.6428571428571428,
+        "support": 8.0
+      }
+    }
+  }
+}
